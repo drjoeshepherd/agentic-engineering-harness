@@ -1,4 +1,4 @@
-# Serious Agentic Engineering Harness
+# Agentic Engineering Harness
 
 This repository is an AI-native software delivery operating system for teams that want agents such as Codex to perform the implementation work while humans retain strategic and risk-bearing control.
 
