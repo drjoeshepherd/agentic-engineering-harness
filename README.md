@@ -1,13 +1,6 @@
-﻿# AI Agent Repo Starter
+# Agentic Engineering Harness
 
-This repository is a starting point for any codebase that wants disciplined AI coding-agent execution without bloating the root of the repo.
-
-## Root Footprint
-Only two root files are expected:
-- `AGENTS.md`
-- `README.md`
-
-Everything else lives under `.agent/`.
+This repository is an AI-native software delivery operating system for teams that want agents such as Codex to perform the implementation work while humans retain strategic and risk-bearing control.
 
 ## Included Operating System
 - `.agent/SOUL.md`: enduring engineering posture
