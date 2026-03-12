@@ -1,4 +1,4 @@
-# Prompt Template: Bugfix
+﻿# Prompt Template: Bugfix
 
 1. reproduce the issue if possible
 2. identify the smallest credible fix

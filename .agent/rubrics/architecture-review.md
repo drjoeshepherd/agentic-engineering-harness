@@ -1,4 +1,4 @@
-# Architecture Review Rubric
+﻿# Architecture Review Rubric
 
 - Does the change respect documented boundaries?
 - Does it introduce a new dependency or subsystem?

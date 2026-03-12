@@ -1,4 +1,4 @@
-# Approval Policy
+﻿# Approval Policy
 
 ## Autonomy allowed
 Agents may usually perform without approval:

@@ -1,4 +1,4 @@
-# Documentation Drift Policy
+﻿# Documentation Drift Policy
 
 Documentation drift is a real defect.
 

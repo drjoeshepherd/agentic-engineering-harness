@@ -1,74 +1,38 @@
-# AGENTS.md
+﻿# AGENTS.md
 
-Read this file first, then follow the linked source-of-truth documents.
+Use this repository as a thin, reusable operating layer for AI-assisted software delivery.
 
-## Mission
-Build and evolve software systems through disciplined, fully agentic execution.
+## Start Here
+Read these files in order:
+1. `README.md`
+2. `.agent/SOUL.md`
+3. `.agent/policies/approvals.md`
+4. `.agent/policies/agent-coding-standards.md`
+5. `.agent/operating-system/README.md`
 
-Humans define:
-- business intent
-- risk tolerance
-- constraints
-- approvals
-- release decisions
-
-Agents perform:
-- analysis
-- design drafting
-- implementation
-- testing
-- infrastructure changes
-- documentation updates
-- evidence collection
-
-## Primary source of truth
-
-### Product
-- `PRODUCT.md`
-- `docs/product/vision.md`
-- `docs/product/goals.md`
-- `docs/product/constraints.md`
-- `docs/product/requirements/`
-- `docs/product/specs/`
-- `docs/product/acceptance/`
-
-### Architecture
-- `ARCHITECTURE.md`
-- `docs/architecture/`
-
-### Governance
-- `SECURITY.md`
-- `QUALITY.md`
-- `OPERATIONS.md`
-- `DECISIONS.md`
-- `.agent/policies/`
-
-### Execution
-- `docs/exec-plans/`
-- `.agent/memory/task-state/`
-- `.agent/memory/evidence/`
-
-## Required workflow
-1. understand product intent and constraints
-2. identify impacted domains
-3. create or update an execution plan
-4. identify required approvals
+## Core Workflow
+1. understand the request, constraints, and risk tier
+2. check `.agent/operating-system/product/` for intent and constraints
+3. create or update a plan in `.agent/operating-system/plans/` when the work is material
+4. request approval before any approval-boundary action
 5. implement in small, verifiable increments
-6. run verification and QA loops
-7. inspect failures, logs, traces, and evidence
-8. repair until done criteria are met
-9. update docs, runbooks, decisions, and changelog
-10. package work for review with evidence
+6. run the smallest useful verification loop
+7. update decisions, plans, and docs when the system truth changes
+8. store evidence or task-state notes when the work benefits from durable traceability
 
-## Approval boundaries
+## Mandatory Artifacts
+- ADRs live in `.agent/operating-system/decisions/`
+- plans live in `.agent/operating-system/plans/active`, `backlog`, or `historical`
+- durable repo-wide standards live under `.agent/policies/`
+- prompts, rubrics, and schemas live under `.agent/`
+
+## Approval Boundaries
 Stop and request human approval before:
-- destructive migrations
-- data deletion or retention changes
-- secret-management changes
-- production configuration changes
-- permission model changes
-- infrastructure changes with meaningful blast radius
-- changes that relax security controls
+- destructive data changes or irreversible migrations
+- changes to secrets, identity, auth, or permission boundaries
+- production configuration or infrastructure changes with meaningful blast radius
+- public exposure of new endpoints or integrations
+- changes that weaken security controls
 
-## Local file precedence
-Nested `AGENTS.md` files override or refine instructions for their subtree.
+## Footprint Rule
+Keep the root light. Prefer placing agent operating artifacts under `.agent/operating-system/` instead of adding new root-level files.

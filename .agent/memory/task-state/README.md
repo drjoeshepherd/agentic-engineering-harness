@@ -1,4 +1,4 @@
-# Task State
+﻿# Task State
 
 Store:
 - task summaries
